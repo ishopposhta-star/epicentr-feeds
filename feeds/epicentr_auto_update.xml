@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-08 21:33">
+<yml_catalog date="2026-12-09 09:35">
   <shop>
     <offers>
       <offer id="b-LL1206" available="false">
@@ -2236,8 +2236,9 @@
         <price>2299</price>
         <price_old>2899</price_old>
       </offer>
-      <offer id="b-HB0161" available="false">
+      <offer id="b-HB0161" available="true">
         <price>2649</price>
+        <price_old>3399</price_old>
       </offer>
       <offer id="b-CH0109" available="true">
         <price>1449</price>
@@ -2548,9 +2549,8 @@
         <price>3749</price>
         <price_old>4699</price_old>
       </offer>
-      <offer id="b-GR0006" available="true">
+      <offer id="b-GR0006" available="false">
         <price>999</price>
-        <price_old>1299</price_old>
       </offer>
       <offer id="b-ZX3138" available="true">
         <price>1299</price>
@@ -3124,8 +3124,9 @@
       <offer id="b-MI6421" available="false">
         <price>1149</price>
       </offer>
-      <offer id="b-CR0831" available="false">
+      <offer id="b-CR0831" available="true">
         <price>1249</price>
+        <price_old>1599</price_old>
       </offer>
       <offer id="b-MI6107" available="false">
         <price>1199</price>
@@ -3588,9 +3589,8 @@
         <price>1249</price>
         <price_old>1599</price_old>
       </offer>
-      <offer id="b-GR0007" available="true">
+      <offer id="b-GR0007" available="false">
         <price>849</price>
-        <price_old>1099</price_old>
       </offer>
       <offer id="b-MI0624" available="false">
         <price>1649</price>
