@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-15 13:30">
+<yml_catalog date="2026-12-15 17:34">
   <shop>
     <offers>
       <offer id="b-LL1206" available="false">
@@ -269,9 +269,8 @@
       <offer id="b-32168000" available="false">
         <price>13249</price>
       </offer>
-      <offer id="b-KR5011" available="true">
+      <offer id="b-KR5011" available="false">
         <price>4949</price>
-        <price_old>6199</price_old>
       </offer>
       <offer id="b-KR5203" available="true">
         <price>6349</price>
@@ -2251,9 +2250,8 @@
         <price>1549</price>
         <price_old>1999</price_old>
       </offer>
-      <offer id="b-ZX2995" available="true">
+      <offer id="b-ZX2995" available="false">
         <price>1049</price>
-        <price_old>1399</price_old>
       </offer>
       <offer id="b-GF0013" available="true">
         <price>1199</price>
